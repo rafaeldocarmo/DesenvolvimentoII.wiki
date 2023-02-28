@@ -14,7 +14,7 @@
    Os principais critérios de qualidade para o aplicativo incluem usabilidade, confiabilidade e segurança. Ele deve ser fácil de usar, confiável e seguro para os usuários e para os cabeleireiros que oferecem seus serviços. Além disso, a qualidade do serviço prestado pelos cabeleireiros deve ser alta para garantir a satisfação dos usuários e fidelização dos clientes.
 
 # Diagrama de Casos De Usos
-#####  O diagrama inclui seis casos de uso principais
+**O diagrama inclui seis casos de uso principais**
 *  Login do cliente : 
 Se o cliente não estiver logado no aplicativo, ele precisará fazer login antes de agendar um serviço. 
 *  Visualizar informações do fornecedor de serviços: 

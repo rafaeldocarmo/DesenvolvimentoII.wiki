@@ -37,8 +37,8 @@ O caso de uso mais importante do sistema é o "Agendar corte de cabelo em casa",
 
 ![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20casos%20de%20uso.jpg?raw=true)
 
-# Modelo de Domínio :
-** Para este aplicativo, teremos as seguintes classes:**
+# Modelo de Domínio 
+**Para este aplicativo, teremos as seguintes classes:**
 * **Cliente:** 
 representa o cliente que deseja agendar um serviço de cabeleireiro em casa. Tem os atributos nome, email, telefone e endereço.
 * **Fornecedor:** 
@@ -56,8 +56,8 @@ O cliente faz um pagamento ao fornecedor pelo serviço prestado.
 * **Também teremos a seguinte herança:**
 O fornecedor é um tipo de usuário, que tem os atributos email e senha.
 
-# Prototipação :
-** Quanto à prototipação das telas, utilizaremos a ferramenta Figma para elaborar os wireframes das principais telas do aplicativo. As telas que serão desenvolvidas são:**
+# Prototipação 
+**Quanto à prototipação das telas, utilizaremos a ferramenta Figma para elaborar os wireframes das principais telas do aplicativo. As telas que serão desenvolvidas são:**
 * **Tela de login:** 
 onde o usuário deve inserir seu email e senha para acessar o aplicativo.
 * **Tela de cadastro de cliente:** 

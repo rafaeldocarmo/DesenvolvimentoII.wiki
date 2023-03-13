@@ -39,16 +39,21 @@ O caso de uso mais importante do sistema é o "Agendar corte de cabelo em casa",
 
 # Modelo de Domínio :
 #### Para este aplicativo, teremos as seguintes classes:
-##### **Cliente:** representa o cliente que deseja agendar um serviço de cabeleireiro em casa. Tem os atributos nome, email, telefone e endereço.
-##### **Fornecedor:** representa o cabeleireiro que oferece serviços de beleza em casa. Tem os atributos nome, email, telefone, endereço, especialidade e avaliações.
-##### **Serviço:** representa o serviço de corte de cabelo, tingimento ou estilização que o cliente deseja agendar. Tem os atributos tipo de serviço, preço e duração.
-##### **Agendamento:** representa o agendamento do serviço por parte do cliente. Tem os atributos data, horário, status e avaliação.
-##### **Pagamento:** representa o pagamento feito pelo cliente ao fornecedor pelo serviço prestado. Tem os atributos valor, data, método de pagamento e status.
-##### **Além dessas classes, teremos as seguintes associações:**
+* **Cliente:** 
+representa o cliente que deseja agendar um serviço de cabeleireiro em casa. Tem os atributos nome, email, telefone e endereço.
+* **Fornecedor:** 
+representa o cabeleireiro que oferece serviços de beleza em casa. Tem os atributos nome, email, telefone, endereço, especialidade e avaliações.
+* **Serviço:** 
+representa o serviço de corte de cabelo, tingimento ou estilização que o cliente deseja agendar. Tem os atributos tipo de serviço, preço e duração.
+* **Agendamento:** 
+representa o agendamento do serviço por parte do cliente. Tem os atributos data, horário, status e avaliação.
+* **Pagamento:** 
+representa o pagamento feito pelo cliente ao fornecedor pelo serviço prestado. Tem os atributos valor, data, método de pagamento e status.
+* **Além dessas classes, teremos as seguintes associações:**
 O cliente faz um agendamento com um fornecedor.
 O fornecedor oferece um serviço ao cliente.
 O cliente faz um pagamento ao fornecedor pelo serviço prestado.
-##### **Também teremos a seguinte herança:**
+* **Também teremos a seguinte herança:**
 O fornecedor é um tipo de usuário, que tem os atributos email e senha.
 
 # Prototipação :

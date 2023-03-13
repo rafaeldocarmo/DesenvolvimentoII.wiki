@@ -77,4 +77,8 @@ onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
 
 # Wireframe
 
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/wireframe-%20figma.jpeg?raw=true)
+
 # Diagrama de classes
+
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/wireframe-%20figma.jpeg?raw=true)

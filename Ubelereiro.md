@@ -81,4 +81,4 @@ onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
 
 # Diagrama de classes
 
-![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/wireframe-%20figma.jpeg?raw=true)
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20classes.jpg?raw=true)

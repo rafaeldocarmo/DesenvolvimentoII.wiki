@@ -74,3 +74,7 @@ onde o cliente pode efetuar o pagamento pelo serviço agendado, escolhendo o mé
 onde o cliente pode confirmar o agendamento após inserir as informações de pagamento.
 * **Tela de histórico de agendamentos:** 
 onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
+
+# Wireframe
+
+# Diagrama de classes

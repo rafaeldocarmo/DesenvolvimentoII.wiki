@@ -58,11 +58,19 @@ O fornecedor é um tipo de usuário, que tem os atributos email e senha.
 
 # Prototipação :
 #### Quanto à prototipação das telas, utilizaremos a ferramenta Figma para elaborar os wireframes das principais telas do aplicativo. As telas que serão desenvolvidas são:
-**Tela de login:** onde o usuário deve inserir seu email e senha para acessar o aplicativo.
-**Tela de cadastro de cliente:** onde o cliente pode se cadastrar no aplicativo, inserindo seus dados pessoais.
-**Tela de pesquisa de fornecedor:** onde o cliente pode pesquisar fornecedores disponíveis para atender em sua região.
-**Tela de perfil do fornecedor:** onde o cliente pode ver informações detalhadas sobre o fornecedor selecionado, incluindo avaliações de outros usuários.
-**Tela de agendamento:** onde o cliente pode agendar um serviço com um fornecedor, escolhendo o tipo de serviço, data e horário desejados.
-**Tela de pagamento:** onde o cliente pode efetuar o pagamento pelo serviço agendado, escolhendo o método de pagamento e inserindo os dados necessários.
-**Tela de confirmação de agendamento:** onde o cliente pode confirmar o agendamento após inserir as informações de pagamento.
-**Tela de histórico de agendamentos:** onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
+* **Tela de login:** 
+onde o usuário deve inserir seu email e senha para acessar o aplicativo.
+* **Tela de cadastro de cliente:** 
+onde o cliente pode se cadastrar no aplicativo, inserindo seus dados pessoais.
+* **Tela de pesquisa de fornecedor:** 
+onde o cliente pode pesquisar fornecedores disponíveis para atender em sua região.
+* **Tela de perfil do fornecedor:** 
+onde o cliente pode ver informações detalhadas sobre o fornecedor selecionado, incluindo avaliações de outros usuários.
+* **Tela de agendamento:** 
+onde o cliente pode agendar um serviço com um fornecedor, escolhendo o tipo de serviço, data e horário desejados.
+* **Tela de pagamento:** 
+onde o cliente pode efetuar o pagamento pelo serviço agendado, escolhendo o método de pagamento e inserindo os dados necessários.
+* **Tela de confirmação de agendamento:** 
+onde o cliente pode confirmar o agendamento após inserir as informações de pagamento.
+* **Tela de histórico de agendamentos:** 
+onde o cliente pode visualizar seus agendamentos passados e suas avaliações.

@@ -86,6 +86,7 @@ onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
 # Especificação Suplementar
 
 **Histórico de Revisões:**
+
 ![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/Screenshot_1.jpg)
 
 **Segurança:** 

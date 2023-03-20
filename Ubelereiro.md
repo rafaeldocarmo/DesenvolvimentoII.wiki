@@ -85,17 +85,17 @@ onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
 
 # Especificação Suplementar
 
-** Histórico de Revisões **
+**** Histórico de Revisões 
 ![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/Screenshot_1.jpg)
 
-** Segurança **
+**** Segurança 
 * Toda utilização requer autenticação do usuário.
 * Cadastrar um email para recuperação.
 * Para usuários da gerência, a autenticação deve ser realizada utilizando duplo fator de verificação.
-** Usabilidade **
+**** Usabilidade 
 Interface de usuário intuitiva e fácil de usar, com navegação clara e intuitiva para pesquisa, agendamento e pagamento e possibilidade de selecionar cabeleireiros disponíveis com base na localização atual do usuário.
 Exibição clara de informações relevantes sobre cada cabeleireiro, como avaliações, preços e serviços oferecidos. Com notificações para lembretes de agendamento, confirmação do serviço e atualizações sobre o andamento do serviço.
-** Confiabilidade **
+**** Confiabilidade 
 Garantia da segurança dos dados pessoais dos usuários e dos cabeleireiros e disponibilidade de suporte técnico eficiente para solucionar problemas e garantir a satisfação dos usuários.
-** Desempenho **
+**** Desempenho 
 Capacidade de lidar com grande volume de usuários e transações simultâneas, velocidade e eficiência na pesquisa de cabeleireiros disponíveis, e tempo de resposta rápido para a confirmação de agendamento e atualizações de serviço. Com o funcionamento sem interrupções ou falhas que possam prejudicar a experiência do usuário.

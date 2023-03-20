@@ -86,6 +86,7 @@ onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
 # Especificação Suplementar
 
 #### Histórico de Revisões
+
 #### Introdução
 #### Segurança
 * Toda utilização requer autenticação do usuário.

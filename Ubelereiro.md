@@ -37,19 +37,29 @@ O caso de uso mais importante do sistema é o "Agendar corte de cabelo em casa",
 
 **Atores:**
 
-**Cliente -** usuários que desejam agendar serviços de cabeleireiro em casa.
-**Cabeleireiro -** usuários que se cadastram no aplicativo para oferecer seus serviços.
-**Desenvolvedores do aplicativo -** responsáveis pelo desenvolvimento e manutenção do aplicativo.
-**Processadores de pagamento -** responsáveis pelo processamento seguro dos pagamentos dos clientes.
-**Empresas de publicidade -** responsáveis pela promoção e divulgação do aplicativo.
+**Cliente -** 
+usuários que desejam agendar serviços de cabeleireiro em casa.
+**Cabeleireiro -** 
+usuários que se cadastram no aplicativo para oferecer seus serviços.
+**Desenvolvedores do aplicativo -** 
+responsáveis pelo desenvolvimento e manutenção do aplicativo.
+**Processadores de pagamento -** 
+responsáveis pelo processamento seguro dos pagamentos dos clientes.
+**Empresas de publicidade -** 
+responsáveis pela promoção e divulgação do aplicativo.
 
 **Responsabilidades:**
 
-**Cliente -** fazer login, visualizar informações do fornecedor de serviços, visualizar agendamentos futuros, agendar corte de cabelo em casa, confirmar/agendar/cancelar serviços, avaliar o serviço recebido.
-**Cabeleireiro -** fazer login, disponibilizar horários disponíveis, visualizar agendamentos futuros, confirmar serviços agendados, realizar o serviço, avaliar o cliente.
-**Desenvolvedores do aplicativo -** desenvolver e manter o aplicativo, garantir a usabilidade, confiabilidade e segurança do aplicativo.
-**Processadores de pagamento -** processar pagamentos de forma segura.
-**Empresas de publicidade -** promover e divulgar o aplicativo para aumentar o número de usuários e clientes.
+**Cliente -** 
+fazer login, visualizar informações do fornecedor de serviços, visualizar agendamentos futuros, agendar corte de cabelo em casa, confirmar/agendar/cancelar serviços, avaliar o serviço recebido.
+**Cabeleireiro -** 
+fazer login, disponibilizar horários disponíveis, visualizar agendamentos futuros, confirmar serviços agendados, realizar o serviço, avaliar o cliente.
+**Desenvolvedores do aplicativo -** 
+desenvolver e manter o aplicativo, garantir a usabilidade, confiabilidade e segurança do aplicativo.
+**Processadores de pagamento -** 
+processar pagamentos de forma segura.
+**Empresas de publicidade -** 
+promover e divulgar o aplicativo para aumentar o número de usuários e clientes.
 
 ![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20casos%20de%20usoO.jpg?raw=true)
 

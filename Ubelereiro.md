@@ -103,3 +103,47 @@ Garantia da segurança dos dados pessoais dos usuários e dos cabeleireiros e di
 
 **Desempenho:** 
 Capacidade de lidar com grande volume de usuários e transações simultâneas, velocidade e eficiência na pesquisa de cabeleireiros disponíveis, e tempo de resposta rápido para a confirmação de agendamento e atualizações de serviço. Com o funcionamento sem interrupções ou falhas que possam prejudicar a experiência do usuário.
+
+# Requisitos Funcionais 
+
+**Cadastro de cliente:**
+o aplicativo deve permitir que os usuários se cadastrem como clientes, inserindo suas informações pessoais, como nome, endereço, número de telefone e endereço de e-mail.
+
+**Cadastro de fornecedor:** 
+o aplicativo deve permitir que cabeleireiros se cadastrem como fornecedores, fornecendo suas informações pessoais, como nome, endereço, número de telefone, endereço de e-mail, especialidade e avaliações.
+
+**Pesquisar fornecedores de serviços:** 
+o aplicativo deve permitir que os usuários pesquisem cabeleireiros disponíveis para atender em suas casas com base em sua localização.
+
+**Selecionar fornecedor de serviço:** 
+o aplicativo deve permitir que os usuários selecionem um fornecedor de serviço com base em suas preferências e informações sobre o cabeleireiro, como especialidade e avaliações.
+
+**Selecionar tipo de serviço:** 
+o aplicativo deve permitir que os usuários escolham o tipo de serviço que desejam agendar, como corte de cabelo, tingimento ou estilização.
+
+**Escolher data e hora:** 
+o aplicativo deve permitir que os usuários escolham a data e hora para o serviço.
+
+**Visualizar agendamentos futuros:** 
+o aplicativo deve permitir que os usuários visualizem seus agendamentos futuros.
+
+**Confirmar agendamentos de corte de cabelo em casa:** 
+o aplicativo deve permitir que os usuários confirmem seus agendamentos, incluindo uma revisão do serviço a ser prestado e a possibilidade de pagamento.
+
+**Cancelar agendamento de corte de cabelo em casa:**
+o aplicativo deve permitir que os usuários cancelem seus agendamentos existentes.
+
+**Avaliar serviço:**
+o aplicativo deve permitir que os usuários avaliem o serviço prestado pelos cabeleireiros, contribuindo para o processo de classificação de qualidade dos serviços.
+
+**Processamento de pagamento:**
+o aplicativo deve permitir que os usuários façam o pagamento pelos serviços prestados, de maneira segura e confiável.
+
+**Comunicação com fornecedor:** 
+o aplicativo deve permitir que os usuários comuniquem diretamente com os fornecedores de serviços, para esclarecer dúvidas ou fazer solicitações específicas.
+
+**Gerenciamento de perfil de usuário:**
+o aplicativo deve permitir que os usuários gerenciem seus perfis, atualizando informações pessoais ou alterando preferências.
+
+**Gerenciamento de perfil de fornecedor:** 
+o aplicativo deve permitir que os fornecedores gerenciem seus perfis, atualizando informações pessoais, especialidades e avaliações.

@@ -72,9 +72,9 @@ processar pagamentos de forma segura.
 promover e divulgar o aplicativo para aumentar o número de usuários e clientes.
 
 # Especificação de Caso de Uso
-![]()
-![]()
-![]()
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/especificao%20caso%20de%20uso.jpg?raw=true)
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/fluxo%20principal.jpg?raw=true)![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/fluxoss.jpg?raw=true)
+
 
 # Modelo de Domínio 
 **Para este aplicativo, teremos as seguintes classes:**

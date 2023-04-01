@@ -35,6 +35,8 @@ Depois que o serviço é concluído, o cliente pode avaliar o serviço. Este cas
 
 O caso de uso mais importante do sistema é o "Agendar corte de cabelo em casa", já que é o objetivo principal do Usuário ao utilizar o aplicativo. O caso de uso "Disponibilizar horários disponíveis" também é importante, pois permite que o Fornecedor de Serviços informe sua disponibilidade para o serviço. O caso de uso "Confirmar agendamentos de corte de cabelo em casa" é crítico, pois garante que o serviço será realizado conforme combinado, enquanto o caso de uso "Cancelar agendamento de corte de cabelo em casa" é importante para evitar prejuízos para ambas as partes em caso de imprevistos.
 
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20casos%20de%20usoO.jpg?raw=true)
+
 **Atores:**
 
 * **Cliente -** 
@@ -69,7 +71,10 @@ processar pagamentos de forma segura.
 * **Empresas de publicidade -** 
 promover e divulgar o aplicativo para aumentar o número de usuários e clientes.
 
-![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20casos%20de%20usoO.jpg?raw=true)
+# Especificação de Caso de Uso
+![]()
+![]()
+![]()
 
 # Modelo de Domínio 
 **Para este aplicativo, teremos as seguintes classes:**

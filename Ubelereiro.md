@@ -1,4 +1,4 @@
-# Cenário de negócio / Concepção:
+# Cenário de negócio / Concepção
 
 **O problema ou oportunidade percebida**
    Muitas pessoas têm dificuldades em encontrar tempo para ir a um salão de beleza e preferem ter seus cabelos cortados, tingidos ou estilizados no conforto de suas próprias casas. No entanto, nem sempre é fácil encontrar cabeleireiros que ofereçam esse tipo de serviço. O aplicativo tem como objetivo preencher essa lacuna, permitindo que os usuários agendem serviços de cabeleireiro em casa com facilidade.

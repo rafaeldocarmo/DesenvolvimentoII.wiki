@@ -127,7 +127,7 @@ onde o cliente pode visualizar seus agendamentos passados e suas avaliações.
 
 # Diagrama de classes
 
-![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20classes.jpg?raw=true)
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagrama%20de%20classesv1.jpg?raw=true)
 
 # Especificação Suplementar
 

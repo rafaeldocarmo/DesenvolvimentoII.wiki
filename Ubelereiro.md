@@ -199,16 +199,21 @@ o aplicativo deve permitir que os fornecedores gerenciem seus perfis, atualizand
 O usuário acessa as informações do profissional na plataforma, seleciona uma data e hora disponível para agendamento, confirma o agendamento e pode cancelá-lo, se necessário. Após o serviço, ele pode avaliar a experiência. O profissional, por sua vez, acessa sua agenda na plataforma, verifica a disponibilidade para a data e hora solicitadas pelo usuário, confirma o agendamento e cancela-o, se necessário.
 
 
-Segue a descrição das responsabilidades de cada objeto de acordo com os padrões GRASP:
+**Segue a descrição das responsabilidades de cada objeto de acordo com os padrões GRASP:**
 
 **Especialista:**
+
 A responsabilidade de acessar as informações do profissional é atribuída ao objeto Usuário, que é especialista em conhecer as informações dos profissionais.
 **Controlador:**
+
 O objeto Plataforma é responsável por coordenar a interação entre Usuário e Profissional, agendando, cancelando e confirmando as informações do agendamento.
 **Criador:**
+
 O objeto Plataforma é responsável por criar e manter a lista de horários disponíveis para o profissional e os agendamentos futuros.
 **Indireção:**
+
 A interação entre Usuário e Profissional ocorre por meio da Plataforma, que atua como intermediário.
 **Polimorfismo:**
+
 A Plataforma é capaz de gerenciar a interação entre diferentes usuários e profissionais, utilizando a mesma lógica de agendamento e confirmação para todos.
 

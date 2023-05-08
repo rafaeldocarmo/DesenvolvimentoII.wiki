@@ -195,6 +195,7 @@ o aplicativo deve permitir que os usuários gerenciem seus perfis, atualizando i
 o aplicativo deve permitir que os fornecedores gerenciem seus perfis, atualizando informações pessoais, especialidades e avaliações.
 
 # Diagrama Sequêncial UML
+![]()
 
 O usuário acessa as informações do profissional na plataforma, seleciona uma data e hora disponível para agendamento, confirma o agendamento e pode cancelá-lo, se necessário. Após o serviço, ele pode avaliar a experiência. O profissional, por sua vez, acessa sua agenda na plataforma, verifica a disponibilidade para a data e hora solicitadas pelo usuário, confirma o agendamento e cancela-o, se necessário.
 

@@ -220,7 +220,7 @@ A Plataforma é capaz de gerenciar a interação entre diferentes usuários e pr
 # Diagrama de Componentes
 ![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagramadecomponentes.jpeg?raw=true)
 
-### Descrição de cada componente: 
+_**Descrição de cada componente:**_ 
 
 **InterfaceUbelereiro:** está conectado ao componente ControladorApp para permitir a interação da interface do usuário com as funcionalidades do aplicativo.
 

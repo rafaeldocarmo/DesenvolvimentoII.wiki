@@ -217,14 +217,19 @@ A interação entre Usuário e Profissional ocorre por meio da Plataforma, que a
 **Polimorfismo:**
 A Plataforma é capaz de gerenciar a interação entre diferentes usuários e profissionais, utilizando a mesma lógica de agendamento e confirmação para todos.
 
-#Diagrama de Componentes
-![]{}
+# Diagrama de Componentes
+![]{https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagramadecomponentes.jpeg?raw=true}
 
-### Descrição de cada componente: 
+###Descrição de cada componente: 
 
 **InterfaceUbelereiro:** está conectado ao componente ControladorApp para permitir a interação da interface do usuário com as funcionalidades do aplicativo.
+
 **GerenciadorAgendamento:** está conectado ao componente ControladorApp para gerenciar os agendamentos no aplicativo.
+
 **GerenciadorAgendamento:** está conectado ao componente SGDB para armazenar e acessar os dados relacionados aos agendamentos.
+
 **GerenciadorFornecedor:** está conectado ao componente SGDB para armazenar e acessar os dados relacionados aos fornecedores.
+
 **GerenciadorClientes:** está conectado ao componente SGDB para armazenar e acessar os dados relacionados aos clientes.
+
 **Autenticador:** está conectado ao componente SGDB para autenticar e verificar as credenciais dos usuários no sistema.

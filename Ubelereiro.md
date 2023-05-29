@@ -235,4 +235,4 @@ A Plataforma é capaz de gerenciar a interação entre diferentes usuários e pr
 **Autenticador:** está conectado ao componente SGDB para autenticar e verificar as credenciais dos usuários no sistema.
 
 # Diagrama de Pacotes
-![]()
+![](https://github.com/rafaeldocarmo/DesenvolvimentoII/blob/main/diagramdepacotes.jpg?raw=true)

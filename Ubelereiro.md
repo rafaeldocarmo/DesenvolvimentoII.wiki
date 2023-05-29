@@ -233,3 +233,6 @@ A Plataforma é capaz de gerenciar a interação entre diferentes usuários e pr
 **GerenciadorClientes:** está conectado ao componente SGDB para armazenar e acessar os dados relacionados aos clientes.
 
 **Autenticador:** está conectado ao componente SGDB para autenticar e verificar as credenciais dos usuários no sistema.
+
+# Diagrama de Pacotes
+![]()
